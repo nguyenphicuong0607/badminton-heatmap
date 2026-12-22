@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Môi trường & cache
+__pycache__/
+.venv/
+*.pyc
+
+# Video & data nặng (để trên Google Drive chung)
+data/raw_videos/
+data/frames/
+outputs/
+*.mp4
+*.avi
