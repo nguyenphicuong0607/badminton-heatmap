@@ -1,0 +1,84 @@
+{
+  "video_id": "match1_denmark_test",
+  "video_path": "/home/enpieseaa/Downloads/badminton_heatmap/data/raw_videos/match1_denmark_test.mp4",
+  "video_fps": 30.0,
+  "stride": 2,
+  "sample_fps": 15.0,
+  "range_sec": [
+    0.0,
+    900.3
+  ],
+  "sampled_frames": 13501,
+  "valid_frames": 4343,
+  "valid_pct": 32.17,
+  "reject_counts": {
+    "camera_cut": 8755,
+    "cut_margin": 260,
+    "scene_overlay": 5,
+    "no_blob": 33,
+    "out_of_near_court": 105
+  },
+  "homography_reproj_cm_mean": 0.533,
+  "model_tag": "final_diff_mask_gn",
+  "use_tta": true,
+  "stats": {
+    "valid_frames": 4343,
+    "valid_duration_sec": 289.53,
+    "valid_duration_min": 4.83,
+    "mean_pos_m": {
+      "x": 3.246,
+      "y": 10.767
+    },
+    "std_pos_m": {
+      "x": 1.22,
+      "y": 1.25
+    },
+    "y_bounds_m": [
+      6.7,
+      8.93,
+      11.17,
+      13.4
+    ],
+    "x_bounds_m": [
+      0.46,
+      2.19,
+      3.91,
+      5.64
+    ],
+    "zone_3x3_pct": [
+      [
+        2.07,
+        2.23,
+        3.94
+      ],
+      [
+        10.22,
+        38.66,
+        12.85
+      ],
+      [
+        10.75,
+        6.12,
+        13.15
+      ]
+    ],
+    "depth_pct": {
+      "front_net": 8.24,
+      "mid": 61.73,
+      "back_base": 30.03
+    },
+    "width_pct": {
+      "left": 23.05,
+      "center": 47.02,
+      "right": 29.93
+    },
+    "smoothed_est_distance_m": 338.8,
+    "smoothed_avg_speed_mps": 1.18
+  },
+  "demo": {
+    "start_sec": 724.1,
+    "end_sec": 784.0,
+    "frames": 900
+  },
+  "runtime_sec": 224.8
+}
